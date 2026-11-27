@@ -1,0 +1,62 @@
+
+# Credentials and private configuration
+.env
+.env.*
+!.env.example
+*credentials*.json
+*service-account*.json
+*service_account*.json
+*.pem
+*.key
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local scientific data and measurements
+data/*
+!data/boundary-format.example.json
+!data/field-reference-format.csv
+!data/observation-metadata.example.json
+
+# Local scientific documents and indexes
+knowledge/*
+!knowledge/document-metadata.example.json
+
+# Databases
+*.sqlite
+*.sqlite3
+*.sqlite*
+*.db
+
+# Downloaded satellite imagery
+*.tif
+*.tiff
+*.nc
+*.hdf
+*.h5
+*.zarr
+
+# Archives and logs
+*.zip
+*.tar.gz
+*.log
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build outputs
+build/
+dist/
+*.egg-info/

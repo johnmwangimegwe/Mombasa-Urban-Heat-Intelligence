@@ -1,0 +1,15 @@
+{
+  "city": "Mombasa",
+  "sensor": "REPLACE_WITH_SENSOR",
+  "instrument_family": "REPLACE_WITH_INSTRUMENT_FAMILY",
+  "product_id": "REPLACE_WITH_GRANULE_ID",
+  "source_url": "https://REPLACE_WITH_PROVIDER_PRODUCT_DOCUMENTATION",
+  "time_utc": "REPLACE_WITH_ACTUAL_TIMEZONE_AWARE_ACQUISITION_TIME",
+  "time_precision_minutes": null,
+  "phase": "REPLACE_WITH_DAY_OR_NIGHT",
+  "effective_resolution_m": null,
+  "unit": "REPLACE_WITH_K_OR_C",
+  "qa_protocol": "REPLACE_WITH_PRODUCT_SPECIFIC_QA_AND_LAND_MASK_PROCEDURE",
+  "reviewer": "REPLACE_WITH_REVIEWER",
+  "kind": "satellite_observation"
+}

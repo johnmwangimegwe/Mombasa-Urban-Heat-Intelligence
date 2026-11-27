@@ -1,0 +1,118 @@
+[
+  {
+    "id": "USGS-GAPS",
+    "title": "Landsat Collection 2 surface temperature data gaps due to missing ASTER GED",
+    "publisher": "USGS",
+    "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature-data-gaps-due-missing-aster-ged",
+    "kind": "technical documentation",
+    "text": "Thermal retrievals depend on emissivity inputs from ASTER GED. Missing emissivity can leave persistent gaps in Landsat surface temperature. Missing pixels must not be interpreted as cool surfaces. Separate unavailable retrievals from cloud-screening losses and retain missingness in reports."
+  },
+  {
+    "id": "USGS-ST",
+    "title": "Landsat Collection 2 Surface Temperature",
+    "publisher": "USGS",
+    "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature",
+    "kind": "technical documentation",
+    "text": "Landsat surface temperature is a satellite retrieval that uses thermal radiance, emissivity and atmospheric information. Errors near clouds and cloud shadows are known. Compare quality-screened observations and do not treat surface temperature as 2 metre air temperature."
+  },
+  {
+    "id": "LANDSAT-QA",
+    "title": "USGS Landsat 8 Level 2 Collection 2 Tier 1",
+    "publisher": "Google Earth Engine / USGS",
+    "url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC08_C02_T1_L2",
+    "kind": "data catalog",
+    "text": "ST_B10 scaling is 0.00341802 kelvin per digital number with an offset of 149 K. L2SR products have masked surface temperature bands. ST_QA scales by 0.01 K and ST_CDIST by 0.01 km. QA_PIXEL and QA_RADSAT encode screening information."
+  },
+  {
+    "id": "MODIS-QA",
+    "title": "MOD11A1.061 Terra Land Surface Temperature and Emissivity Daily Global 1km",
+    "publisher": "NASA / Google Earth Engine",
+    "url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD11A1",
+    "kind": "data catalog",
+    "text": "MODIS daytime LST has a nominal 1 km resolution and its own quality indicators and temperature scale. Different acquisition times and mixed land-water footprints limit comparison with Landsat. Use it as a separate contextual cross-check, not as a fine-resolution substitute."
+  },
+  {
+    "id": "ERA5-AIR",
+    "title": "ERA5-Land Daily Aggregated",
+    "publisher": "ECMWF / Copernicus / Google Earth Engine",
+    "url": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_LAND_DAILY_AGGR",
+    "kind": "data catalog",
+    "text": "The reanalysis provides 2 metre air temperature on a coarse grid of approximately 11 km. It is a model-based environmental context variable, not a neighbourhood ground station observation and not land surface temperature."
+  },
+  {
+    "id": "WB-KENYA-2023",
+    "title": "Kenya Country Climate and Development Report (2023)",
+    "publisher": "World Bank",
+    "url": "https://documents1.worldbank.org/curated/en/099111523061636755/pdf/P17979217cca7cc0145841451b1a56a1ed5362d82f3a.pdf",
+    "kind": "policy report",
+    "text": "The report examines Kenyan urban heat and associates spatial heat distribution with settlement patterns. Its urban temperature comparisons refer to the hottest months of 2013 to 2022. A seasonal city statistic is not a calibration target for individual neighbourhoods or annual composites."
+  },
+  {
+    "id": "UON-MOMBASA",
+    "title": "Planning Implications of Urban Heat Island Effect in Mombasa",
+    "publisher": "University of Nairobi repository",
+    "url": "https://erepository.uonbi.ac.ke/items/6cbecb1e-5ae5-4cee-96ff-e5cc60b8ed93/full",
+    "kind": "university research",
+    "text": "This local study investigates heat in Mvita and discusses vegetation, impervious surfaces, urban materials and coastal humidity. Its selected historical satellite observations and weather analysis differ from this application's sampling design. It provides planning context, not a numerical validation of new results."
+  },
+  {
+    "id": "NAIROBI-LCZ",
+    "title": "Inter-local climate zone differentiation of land surface temperatures for Management of Urban Heat in Nairobi City, Kenya",
+    "publisher": "Urban Climate",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2212095519301117",
+    "kind": "journal article",
+    "text": "The study uses local climate zones to examine spatial differences in Nairobi's land surface temperatures. Urban form and land cover are relevant to urban heat management. Do not infer causality or transfer Nairobi estimates directly to Mombasa."
+  },
+  {
+    "id": "WHO-HEAT",
+    "title": "Heat and health",
+    "publisher": "World Health Organization",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health",
+    "kind": "public health guidance",
+    "text": "Heat strain depends on humidity, wind, thermal radiation, activity, exposure and vulnerability, in addition to air temperature. Heat action plans require public health and meteorological expertise. Satellite surface-temperature thresholds alone are not medical alert thresholds or sufficient evidence for allocating services."
+  },
+  {
+    "id": "UPPERHILL",
+    "title": "Analysis of the Relationship between Land Surface Temperature and Vegetation and Built-Up Indices in Upper-Hill, Nairobi",
+    "publisher": "Kenyatta University repository",
+    "url": "https://ir-library.ku.ac.ke/items/4dda798e-79ec-493a-874f-c86b5a944f29",
+    "kind": "research article repository",
+    "text": "The study examines spatial and temporal relationships between LST, vegetation and built-up indicators in Upper Hill. Use paired spatial observations to describe associations; correlation does not show that changing vegetation alone causes a specified temperature change."
+  },
+  {
+    "id": "ceos-lst-validation",
+    "title": "CEOS Land Surface Temperature Product Validation",
+    "url": "https://lpvs.gsfc.nasa.gov/LSTE/LSTE_home.html",
+    "text": "Independent field radiometric measurements and representative spatial and temporal support are needed for absolute validation. Cross-satellite consistency alone does not prove accuracy.",
+    "publisher": "CEOS",
+    "kind": "technical guidance",
+    "year": null
+  },
+  {
+    "id": "ecostress-catalog",
+    "title": "ECOSTRESS land surface temperature and emissivity",
+    "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_ECOSTRESS_L2T_LSTE_V2",
+    "text": "ECOSTRESS provides 70 m LST, retrieval error, emissivity, cloud and water flags and viewing angle. Screen quality and compare matched times and footprints.",
+    "publisher": "Google Earth Engine Data Catalog",
+    "kind": "technical guidance",
+    "year": null
+  },
+  {
+    "id": "modis-tes-catalog",
+    "title": "MODIS Terra temperature emissivity separation",
+    "url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD21A1D",
+    "text": "Daily TES temperature uses physical units in Earth Engine and specific emissivity and LST quality bits. MOD11 and MOD21 are products of the same instrument, not independent sensors.",
+    "publisher": "Google Earth Engine Data Catalog",
+    "kind": "technical guidance",
+    "year": null
+  },
+  {
+    "id": "viirs-tes-catalog",
+    "title": "VIIRS daily land surface temperature and emissivity",
+    "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VNP21A1D",
+    "text": "Daily VIIRS temperature is a gridded aggregate of qualified observations. Daily timestamp is not an exact pixel acquisition time. Compare daily context separately from direct overpass matchups.",
+    "publisher": "Google Earth Engine Data Catalog",
+    "kind": "technical guidance",
+    "year": null
+  }
+]

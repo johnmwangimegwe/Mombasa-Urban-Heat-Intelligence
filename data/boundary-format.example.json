@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[],"note":"Empty schema guide, not actual geometry. Provide WGS84 Polygon/MultiPolygon features. County properties: city (Mombasa or Nairobi), type (county), source. Named area properties: city, type (ward, subcounty or zone), name, source. Use approved local geometry for policy work."}

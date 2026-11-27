@@ -1,0 +1,38 @@
+# Evidence-first scientific processing and release criteria
+
+## Basis of the changes
+
+The supplied root-cause report includes 24 successful native-scene audits (Likoni and Nyali, 12 dates each). Both areas have one accepted research date in January, none in February and four in March. Equal-scene descriptive date-selection differences are +2.10354 C and +1.68194 C, and additional within-scene screening differences +0.31880 C and +0.23307 C respectively. Maximum absolute same-cell sampled/aggregated scene-mean differences are 0.05392 C and 0.08726 C. The Likoni clear-land scene mean on 23 March is 50.36679 C. These data demonstrate selection imbalance and high original retrievals, not a calibration offset or confirmed instrument error. The archived independent audit was incomplete: 96 area/acquisition records, two withheld ECOSTRESS phase summaries, no completed TES/VIIRS/matchup results. Its original native diagnostics remain available with explicit historical provenance.
+
+## Production estimator
+
+1. Retain official Landsat DN scaling and QA limits. Strict: ST_QA <=3 K, cloud distance >=1 km, valid physical values, quality and saturation flags, permanent water exclusion. Research: separately labelled <=5 K, >=1 km. Never loosen strict QA automatically.
+2. At delivered 30 m sample projection, screen each source value and reference land; aggregate overlapping samples with Earth Engine reduceResolution(mean) to the fixed projected 100 m grid. Require >=80% accepted source-land support of the target cell and >=80% reference land in the target. This is deliberately conservative; delivered 30 m samples are not independent 30 m thermal observations. Uncertainty is an average reported retrieval error statistic, not an independent standard error of a mean.
+3. Aggregate unique dates, use monthly medians and equal weight for represented months, retain original count and 60% qualified spatial criteria. An area or cell with a whole requested month known to have zero strict accepted support is withheld. Even a qualified value is a clear-sky overpass estimate, not all-sky/all-day temperature or proof of absolute accuracy. Research values cannot enter the strict headline, rankings, change, threshold or relationship calculations.
+4. Legacy `*_pixel_day_km2` field names now describe 100 m target-cell area-days passing each stage's 80% support gate. They are not directly comparable to native-pixel area-day counts from old methods. The separate root-cause report retains native diagnostics. The independent Code Editor script reproduces the new aggregation and month gate.
+5. Display current daily summaries for <=16 acquired dates; longer windows use persisted acquisition audits instead. Missing dates are not interpolated. Original native diagnostic reports are displayed only for the same city, dates and boundary fingerprint. They are not reused as current-period estimates. The current method fingerprint invalidates incompatible snapshots and product summaries automatically.
+
+## Independent evidence
+
+- Original MOD11/MYD11, separately screened ECOSTRESS, MODIS TES and VIIRS. Default normal live query attempts three supplementary assets (ECOSTRESS, Terra MOD21 daytime, Suomi NPP VNP21 daytime); all supported assets available in the resumable audit. Product inventory and failed/withheld status are preserved. ECOSTRESS's 3 K profile retains all good flags; a 5 K sensitivity with the same flags is shown only as research if the 3 K profile is unavailable.
+- Coarse candidates use separate day/night context. Select one primary record per instrument family and phase using quality and documented spatial/temporal support, never temperature magnitude. All alternative products remain available. MOD11 and MOD21 on the same instrument are not independent. No averaging different instruments, phases or resolutions. Coarse observations never substitute for fine neighbourhood values. Regional research observations do not acquire representative or policy status because coverage is good.
+- ECOSTRESS paired comparisons: same UTC date, nearest nominal scene timestamp within 30 minutes, >=80% common valid land in 300 m cells, at least 10 cells for descriptive agreement. Strict and research pairing kept separate. Fine sampling grid approximates overlap and does not add effective resolution.
+- MOD11/MYD11 daily view-time diagnostic: same UTC product date, local-solar view time from band times 0.1 h; compare with Landsat scene UTC plus longitude/15, require <=27 minutes (reserve 3 minutes for quantization), view angle <=40 degrees, >=80% Landsat accepted and reference land in native coarse footprint. Daily product can average observations: status is approximate time context, never instantaneous agreement. TES daily products remain contextual, not matched by midnight metadata.
+- Pair comparisons report signed Landsat-minus-reference bias, MAE, RMSE, correlation and paired sample counts. Class diagnostics use fixed 2021 WorldCover >=80% pure class. Local area diagnostics use matched cell centroids inside the study geometry and are not representative neighbourhood means. Insufficient samples are withheld. Date-block summaries require multiple distinct dates; no absolute calibration is asserted.
+- Reviewed offline observations can be registered and matched with the existing importer; they are displayed automatically for the requested window. Provider-native downloads/decoding for Sentinel-3, EUMETSAT and Copernicus still require real files, documented QA and review. Daily/hourly ERA5-Land model context and 2 m air temperature remain separate from retrieved LST.
+- WorldCover built fraction and Dynamic World modal built share are displayed with support separately; different reference years/classes, not an independent accuracy test or actual building-footprint fraction.
+
+## Remaining physical-science gates
+
+No numeric correction is justified by the audit alone. Atmospheric transmittance, emissivity, radiance, cloud distance, QA and class-specific retrieval statistics are displayed to investigate the hot dates, particularly 15 and 23 March and 26 January 2025. Independent same-time measurements are still required to diagnose atmospheric correction or emissivity errors. The new authenticated Earth Engine computations have not been run by the package author. A completed computation is not a validation pass. Use approved geographic boundaries, reviewed rural references, calibrated representative field radiometry and preregistered accuracy criteria before decision-making. No gap-filled or fused temperature model is delivered as a validated estimator: genuine spatiotemporal training and independent held-out observations are missing. Missing values remain missing; no synthetic defaults or literature substitution. External raw product decoding/download automation is not implemented. This is an evidence-first research application, not a certified policy or health-alert system.
+
+## Official documentation
+
+- Landsat C2 L2: https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC08_C02_T1_L2
+- USGS known issues: https://www.usgs.gov/landsat-missions/landsat-collection-2-known-issues
+- Earth Engine aggregation: https://developers.google.com/earth-engine/guides/resample
+- ECOSTRESS: https://developers.google.com/earth-engine/datasets/catalog/NASA_ECOSTRESS_L2T_LSTE_V2
+- MOD11 view time and QA: https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD11A1
+- MODIS TES: https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD21A1D
+- VIIRS: https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VNP21A1D
+- LST validation: https://lpvs.gsfc.nasa.gov/LSTE/LSTE_home.html
