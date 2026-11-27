@@ -1,6 +1,4 @@
-> Installation: [merge the replacement files](INSTALL_REPLACEMENT.md). Scientific changes: [evidence-first methodology and remaining gates](docs/EVIDENCE_FIRST.md).
-
-# Mombasa Urban Heat Intelligence
+# **Mombasa Urban Heat Intelligence**
 
 **Building Mombasa Urban Heat Intelligence with Google Earth Engine and Google A2UI** | 
 Google Earth Engine | Gemini | Google Agent Development Kit | Google A2UI
